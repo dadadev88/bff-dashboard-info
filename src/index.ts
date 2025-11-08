@@ -16,3 +16,6 @@ app.use('/api/v1', apiRouter);
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
 });
+
+export default app;
+

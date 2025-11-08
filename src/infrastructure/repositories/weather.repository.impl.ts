@@ -13,7 +13,6 @@ export class WeatherRepositoryImpl implements WeatherRepository {
       const data = await response.json() as CurrentWeatherResponse;
       return WeatherMapper.toDomain(data);
     } catch (error) {
-      console.error(error);
       return null;
     }
   }

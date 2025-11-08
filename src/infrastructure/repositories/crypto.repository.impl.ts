@@ -14,7 +14,6 @@ export class CryptoRepositoryImpl implements CryptoRepository {
       const data = await response.json() as CryptoInstrumentResponse;
       return CryptoMapper.toDomain(data.Data[instrument]);
     } catch (error) {
-      console.error(error);
       return null;
     }
   }
